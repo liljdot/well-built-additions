@@ -14,7 +14,7 @@
   --color-base-200: #f8f8f8;
   --color-base-300: #d4d4d4;
   --color-base-content: #ffffff;
-  --color-primary: #001649;
+  --color-primary: #333333;
   --color-primary-content: #ffffff;
   --color-secondary: #1dcd9f;
   --color-secondary-content: #ffffff;
@@ -50,7 +50,8 @@
 
 @theme inline {
   --font-heading: var(--font-sans);
-  --font-sans: var(--font-sans);
+  --font-outfit: var(--font-outfit);
+  --font-iosevka_charon: var(--font-iosevka_charon);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);

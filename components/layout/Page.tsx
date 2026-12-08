@@ -1,6 +1,7 @@
 import { cn } from "cn"
 import { ComponentProps } from "react"
 
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
 interface Props extends ComponentProps<"main"> { }
 
 const Page: React.FC<Props> = ({
@@ -10,7 +11,7 @@ const Page: React.FC<Props> = ({
     return (
         <main
             className={cn(
-                "flex flex-col w-full mt-16 md:mt-23",
+                "flex flex-col w-full pt-16 md:pt-40",
                 className
             )}
             {...props}

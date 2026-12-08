@@ -1,0 +1,49 @@
+import Section from "@/components/layout/Section";
+import Reveal from "@/components/ui/Reveal";
+import { H1 } from "@/components/ui/Typography";
+import Link from "next/link";
+
+const HeroSection: React.FC = () => {
+    return (
+        <Section className="flex flex-col gap-15 snap-start h-screen">
+            <div className="flex flex-col gap-10">
+                <div className="flex flex-col text-primary">
+                    <Reveal className="w-full">
+                        <p className="text-base font-normal font-outfit">
+                            CONSTRUCTION · ARCHITECTURAL SOLUTIONS
+                        </p>
+                    </Reveal>
+                    <div className="flex flex-row items-center">
+                        <Reveal className="w-1/2" delay={0.6}>
+                            <H1>
+                                Building with Purpose.
+                                <br />
+                                <i>Designing with Finesse.</i>
+                            </H1>
+                        </Reveal>
+
+                        <Reveal className="w-1/2" delay={1.2}>
+                            <p className="text-base font-normal font-outfit px-6">
+                                We design, build and craft refined spaces, from complete structures to the architectural details that define them.
+                            </p>
+                        </Reveal>
+                    </div>
+                </div>
+
+                <div className="flex flex-row gap-6">
+                    <Link href={""} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
+                        View Our Projects
+                    </Link>
+
+                    <Link href={""} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
+                        View Our Projects
+                    </Link>
+                </div>
+            </div>
+
+            <div className="flex border h-full bg-[url('/assets/images/hero-image.png')] bg-center bg-no-repeat bg-cover"></div>
+        </Section>
+    );
+}
+
+export default HeroSection
