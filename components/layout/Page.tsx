@@ -11,7 +11,7 @@ const Page: React.FC<Props> = ({
     return (
         <main
             className={cn(
-                "flex flex-col w-full pt-16 md:pt-40",
+                "flex flex-col w-full pt-20 md:pt-40",
                 className
             )}
             {...props}

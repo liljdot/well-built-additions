@@ -6,7 +6,7 @@ import Link from "next/link";
 const HeroSection: React.FC = () => {
     return (
         <Section className="flex flex-col gap-15 snap-start h-screen">
-            <div className="flex flex-col gap-10">
+            <div className="hidden md:flex flex-col gap-10">
                 <div className="flex flex-col text-primary">
                     <Reveal className="w-full">
                         <p className="text-base font-normal font-outfit">
@@ -41,7 +41,42 @@ const HeroSection: React.FC = () => {
                 </div>
             </div>
 
-            <div className="flex border h-full bg-[url('/assets/images/hero-image.png')] bg-center bg-no-repeat bg-cover"></div>
+            <div className="flex border h-fit md:h-full bg-[url('/assets/images/hero-image.png')] bg-center bg-no-repeat bg-cover">
+                <div className="flex md:hidden flex-col gap-10 px-4 py-9 justify-center">
+                    <div className="flex flex-col text-white md:text-primary text-center md:text-left">
+                        <Reveal className="w-full">
+                            <p className="text-xs/8 md:text-base text-center md:text-left font-normal font-outfit">
+                                CONSTRUCTION · ARCHITECTURAL SOLUTIONS
+                            </p>
+                        </Reveal>
+                        <div className="flex flex-col gap-4 md:flex-row items-center">
+                            <Reveal className="w-full md:w-1/2" delay={0.6}>
+                                <H1>
+                                    Building with Purpose.
+                                    <br />
+                                    <i>Designing with Finesse.</i>
+                                </H1>
+                            </Reveal>
+
+                            <Reveal className="w-full md:w-1/2" delay={1.2}>
+                                <p className="text-base/6 font-normal font-outfit px-6">
+                                    We design, build and craft refined spaces, from complete structures to the architectural details that define them.
+                                </p>
+                            </Reveal>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-row gap-6 justify-center">
+                        <Link href={""} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                            View Our Projects
+                        </Link>
+
+                        <Link href={""} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                            View Our Projects
+                        </Link>
+                    </div>
+                </div>
+            </div>
         </Section>
     );
 }

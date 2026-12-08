@@ -9,7 +9,7 @@ const H1 = ({
     ...props
 }: H1Props) => {
     return (
-        <h1 className={cn("font-outfit text-[28px] lg:text-[54px]", className)} {...props}>
+        <h1 className={cn("font-outfit text-2xl/8 lg:text-[54px]/20", className)} {...props}>
             {children}
         </h1>
     )
