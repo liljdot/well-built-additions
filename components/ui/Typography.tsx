@@ -1,5 +1,5 @@
 import { cn } from "cn"
-import { ComponentProps } from "react"
+import { ComponentProps, FC } from "react"
 
 type H1Props = ComponentProps<"h1">
 
@@ -23,7 +23,7 @@ const H2 = ({
     ...props
 }: H2Props) => {
     return (
-        <h2 className={cn("text-lg lg:text-4xl font-source-serif text-accent font-semibold", className)} {...props}>
+        <h2 className={cn("text-lg/6 lg:text-[45px]/17.5 font-outfit", className)} {...props}>
             {children}
         </h2>
     )
@@ -57,4 +57,20 @@ const H6 = ({
     )
 }
 
-export { H1, H2, H3, H6 }
+type CaptionProps = ComponentProps<"p">
+
+const Caption: FC<CaptionProps> = ({
+    className,
+    ...props
+}) => {
+    return (
+        <p
+            className={cn("font-outfit text-base text-left w-fit",
+                "pb-1 border-b border-primary",
+                className)}
+            {...props}
+        />
+    )
+}
+
+export { H1, H2, H3, H6, Caption }

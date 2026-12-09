@@ -30,6 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-neutral">
         <Header />
         {children}
+        {/* <div className="flex h-200 w-full bg-black"></div> */}
       </body>
     </html>
   );

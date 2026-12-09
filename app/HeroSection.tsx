@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const HeroSection: React.FC = () => {
     return (
-        <Section className="flex flex-col gap-15 snap-start h-screen">
+        <Section className="flex flex-col gap-15 h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
             <div className="hidden md:flex flex-col gap-10">
                 <div className="flex flex-col text-primary">
                     <Reveal className="w-full">
@@ -41,7 +41,7 @@ const HeroSection: React.FC = () => {
                 </div>
             </div>
 
-            <div className="flex border h-fit md:h-full bg-[url('/assets/images/hero-image.png')] bg-center bg-no-repeat bg-cover">
+            <div className="flex border h-fit md:min-h-190 bg-[url('/assets/images/hero-image.png')] bg-center bg-no-repeat bg-cover">
                 <div className="flex md:hidden flex-col gap-10 px-4 py-9 justify-center">
                     <div className="flex flex-col text-white md:text-primary text-center md:text-left">
                         <Reveal className="w-full">
