@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const HeroSection: React.FC = () => {
     return (
-        <Section className="flex flex-col gap-15 h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
+        <Section className="flex flex-col gap-15 min-h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
             <div className="hidden md:flex flex-col gap-10">
                 <div className="flex flex-col text-primary">
                     <Reveal className="w-full">

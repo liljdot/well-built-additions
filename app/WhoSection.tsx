@@ -5,7 +5,7 @@ import Link from "next/link"
 
 const WhoSection: React.FC = () => {
     return (
-        <Section className="flex flex-col gap-8.5  md:gap-15 h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
+        <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
             <Caption className="text-primary">
                 WHO WE ARE
             </Caption>
