@@ -16,7 +16,7 @@ const Section: React.FC<Props> = ({
     return (
         <section
             // className={cn("flex flex-col px-4.5 md:px-30",
-            className={cn("flex flex-col px-4 lg:px-30 snap-start",
+            className={cn("flex flex-col px-4 md:px-20 2xl:px-30 snap-start",
                 className
             )}
             {...props}

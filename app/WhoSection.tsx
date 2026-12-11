@@ -10,7 +10,7 @@ const WhoSection: React.FC = () => {
                 WHO WE ARE
             </Caption>
 
-            <div className="flex flex-col gap-8.5 md:gap-15 lg:px-46">
+            <div className="flex flex-col gap-8.5 md:gap-15  lg:px-30 2xl:px-46">
                 <Reveal className="w-full">
                     <H2 className="text-primary">
                         Great spaces are defined by more than how they look.
