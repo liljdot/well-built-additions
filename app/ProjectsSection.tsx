@@ -31,8 +31,8 @@ const ProjectsSection: React.FC = async () => {
             </div>
 
             <Padding>
-                <Link href={"/about"} className="flex md:self-end justify-self-end">
-                    More About Us →
+                <Link href={"/projects"} className="flex md:self-end justify-self-end">
+                    View All Projects →
                 </Link>
             </Padding>
         </Section>

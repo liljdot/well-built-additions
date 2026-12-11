@@ -3,6 +3,8 @@ import Page from "@/components/layout/Page"
 import HeroSection from "./HeroSection";
 import WhoSection from "./WhoSection";
 import ProjectsSection from "./ProjectsSection";
+import Footer from "@/components/layout/Footer";
+import WhatSection from "./WhatSection";
 
 
 export default function Home() {
@@ -11,6 +13,8 @@ export default function Home() {
       <HeroSection />
       <WhoSection />
       <ProjectsSection />
+      <WhatSection />
+      {/* <Footer /> */}
     </Page>
   );
 }

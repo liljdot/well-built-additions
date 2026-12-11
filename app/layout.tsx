@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Iosevka_Charon } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -30,7 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-neutral">
         <Header />
         {children}
-        {/* <div className="flex h-200 w-full bg-black"></div> */}
+        {/* <Footer /> */}
       </body>
     </html>
   );

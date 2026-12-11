@@ -37,7 +37,7 @@ const H3 = ({
     ...props
 }: H3Props) => {
     return (
-        <h3 className={cn("text-2xl lg:text-3xl font-source-serif text-accent font-semibold", className)} {...props}>
+        <h3 className={cn("text-sm lg:text-xl font-outfit", className)} {...props}>
             {children}
         </h3>
     )
