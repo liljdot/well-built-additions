@@ -5,6 +5,7 @@ import WhoSection from "./WhoSection";
 import ProjectsSection from "./ProjectsSection";
 import Footer from "@/components/layout/Footer";
 import WhatSection from "./WhatSection";
+import ElementSection from "./ElementSection";
 
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
       <WhoSection />
       <ProjectsSection />
       <WhatSection />
+      <ElementSection />
       {/* <Footer /> */}
     </Page>
   );
