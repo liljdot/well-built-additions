@@ -12,6 +12,7 @@ import {
     DrawerTrigger,
 } from "@/components/ui/drawer"
 import { Button } from "../ui/button";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "../ui/dropdown-menu";
 
 const Header: React.FC = () => {
 
@@ -46,7 +47,7 @@ const Header: React.FC = () => {
                     </ul> */}
 
                     {/* show on mobile, hidden on desktop */}
-                    <SandwichDrawer />
+                    <SandwichDropdown />
                     {/* <button
                         aria-label="Open menu"
                         className="group flex h-10 w-10 flex-col items-end justify-center gap-[6px] rounded-md p-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-current"
@@ -60,28 +61,44 @@ const Header: React.FC = () => {
     )
 }
 
-const SandwichDrawer: React.FC = () => {
+const SandwichDropdown: React.FC = () => {
 
     return (
         <>
-            <Drawer swipeDirection="right" >
-                <DrawerTrigger render={<Button variant="ghost" aria-label="Open menu"
+            <DropdownMenu >
+                <DropdownMenuTrigger render={<Button variant="ghost" aria-label="Open menu"
                     className="group flex w-13 flex-col items-end justify-center gap-[6px] rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-current" />}>
                     <span className="block h-0.5 w-full rounded-full bg-current transition-all duration-200 group-hover:w-2/3"></span>
                     <span className="block h-0.5 w-2/3 rounded-full bg-current transition-all duration-200 group-hover:w-full"></span>
-                </DrawerTrigger>
-                <DrawerContent>
-                    <DrawerHeader>
-                        <DrawerTitle>Are you absolutely sure?</DrawerTitle>
-                        <DrawerDescription>This action cannot be undone.</DrawerDescription>
-                    </DrawerHeader>
-                    <div className="p-4">{/* Content here */}</div>
-                    <DrawerFooter>
-                        <Button>Submit</Button>
-                        <DrawerClose render={<Button variant="outline" />}>Cancel</DrawerClose>
-                    </DrawerFooter>
-                </DrawerContent>
-            </Drawer>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" className={"rounded-none px-0 py-8 space-y-6"}>
+                    <DropdownMenuItem className={" rounded-none"}>
+                        <Link href={"/"} className="px-8">
+                            Home
+                        </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem className={" rounded-none"}>
+                        <Link href={"about"} className="px-8">
+                            About
+                        </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem className={" rounded-none"}>
+                        <Link href={"services"} className="px-8">
+                            Services
+                        </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem className={" rounded-none"}>
+                        <Link href={"projects"} className="px-8">
+                            Projects
+                        </Link>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem className={" rounded-none"}>
+                        <Link href={"contact"} className="px-8">
+                            Contact
+                        </Link>
+                    </DropdownMenuItem>
+                </DropdownMenuContent>
+            </DropdownMenu>
         </>
     )
 }
