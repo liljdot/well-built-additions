@@ -4,7 +4,7 @@ import { Caption, H2 } from "@/components/ui/Typography"
 
 const WhoSection: React.FC = () => {
     return (
-        <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
+        <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen py-20 md:py-40 overflow-y-scroll scrollbar-none">
             <Caption className="text-primary">
                 WHO WE ARE
             </Caption>
@@ -78,8 +78,24 @@ const WhoSection: React.FC = () => {
                         </li>
                         <li>
                             <strong>Integrity: </strong>Transparency, professionalism and accountability in every relationship.
-                        </li> 
+                        </li>
                     </ul>
+                </p>
+                {/* </Reveal> */}
+
+            </div>
+
+            <Caption className="text-primary">
+                Our Philosophy
+            </Caption>
+
+            <div className="flex flex-col gap-8.5 md:gap-15  lg:px-30 2xl:px-46">
+                <H2 className="text-primary">
+                    Every Element Matters
+                </H2>
+                {/* <Reveal className="w-full" delay={0.6}> */}
+                <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
+                    Exceptional spaces are the result of thoughtful design, attention to detail, quality materials and refined execution. From the first concept to the final finish, we deliver work that reflects functionality, sophistication and lasting quality.
                 </p>
                 {/* </Reveal> */}
             </div>
