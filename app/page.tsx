@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer";
 import WhatSection from "./WhatSection";
 import ElementSection from "./ElementSection";
 import HowSection from "./HowSection";
+import ServeSection from "./ServeSection";
 
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
       <WhatSection />
       <ElementSection />
       <HowSection />
+      <ServeSection />
       {/* <Footer /> */}
     </Page>
   );
