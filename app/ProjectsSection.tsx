@@ -8,7 +8,7 @@ import { ComponentProps, FC } from "react"
 
 
 const ProjectsSection: React.FC = async () => {
-    const images = await getImages();
+    const images = await getImages("/assets/images/featured");
 
     return (
         <Section className="flex flex-col gap-8.5 md:gap-15 min-h-[70vh] md:h-screen px-0 pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
