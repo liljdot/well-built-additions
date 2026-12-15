@@ -1,5 +1,5 @@
 import Section from "@/components/layout/Section"
-import Reveal from "@/components/ui/Reveal"
+// import Reveal from "@/components/ui/Reveal"
 import { Caption, H2 } from "@/components/ui/Typography"
 import Link from "next/link"
 
