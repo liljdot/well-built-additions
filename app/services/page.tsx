@@ -3,6 +3,7 @@ import TitleSection from "./TitleSection";
 import ConstructionSection from "./ConstructionSection";
 import InteriorSection from "./InteriorSection";
 import ExteriorSection from "./ExteriorSection";
+import ApproachSection from "./ApproachSection";
 
 
 
@@ -14,6 +15,7 @@ export default function Services() {
      <ConstructionSection />
      <ExteriorSection />
      <InteriorSection />
+     <ApproachSection />
     </Page>
   );
 }
