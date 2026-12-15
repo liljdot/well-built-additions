@@ -29,7 +29,7 @@ const TitleSection: React.FC = () => {
 
                 </div>
 
-                <div className="flex justify-center">
+                <div className="flex justify-center pb-9">
                     <button className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
                         Start a Project →
                     </button>
