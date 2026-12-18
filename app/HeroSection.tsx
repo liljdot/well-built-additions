@@ -31,12 +31,12 @@ const HeroSection: React.FC = () => {
                 </div>
 
                 <div className="flex flex-row gap-6">
-                    <Link href={""} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
+                    <Link href={"/projects"} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
                         View Our Projects
                     </Link>
 
                     <Link href={""} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
-                        View Our Projects
+                        Start a Project →
                     </Link>
                 </div>
             </div>
@@ -67,12 +67,12 @@ const HeroSection: React.FC = () => {
                     </div>
 
                     <div className="flex flex-row gap-6 justify-center">
-                        <Link href={""} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                        <Link href={"/projects"} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
                             View Our Projects
                         </Link>
 
                         <Link href={""} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
-                            View Our Projects
+                            Start a Project →
                         </Link>
                     </div>
                 </div>
