@@ -58,8 +58,7 @@ const WhoSection: React.FC = () => {
                     The Principles Behind Every Project
                 </H2>
                 {/* <Reveal className="w-full" delay={0.6}> */}
-                <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
-                    <ul className="list-disc">
+                    <ul className="list-disc text-sm/7 md:text-base/8 font-normal font-outfit">
                         <li>
                             <strong>Innovation:</strong> Creative thinking and modern technologies for distinctive outcomes.
                         </li>
@@ -80,7 +79,6 @@ const WhoSection: React.FC = () => {
                             <strong>Integrity: </strong>Transparency, professionalism and accountability in every relationship.
                         </li>
                     </ul>
-                </p>
                 {/* </Reveal> */}
 
             </div>
