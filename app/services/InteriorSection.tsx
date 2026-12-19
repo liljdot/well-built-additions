@@ -19,9 +19,27 @@ const InteriorSection: React.FC = () => {
 
                 {/* <Reveal className="w-full" delay={0.6}> */}
                 <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
-                    Our interior additions are custom-made architectural features, from parametric wall panels and fluted cladding to sculptural dividers, staircase balustrades and lighting. Each one is designed for its space and crafted to fit it precisely.
+                    Our interior additions include custom-made features designed to enhance the appearance and functionality of interior spaces. These range from parametric wall panels and fluted cladding to decorative room dividers, staircase balustrades and lighting features. Each element is carefully designed and finished to complement its surroundings.
                     <br /><br />
-                    Decorative Room Dividers and Screens · Architectural Wall Art and Installations · Decorative and Parametric Wall Panels · Decorative Ceiling Panels and Features · Architectural Lighting Fixtures · Staircase Balustrades and Handrails · Interior Wall Cladding and Fluted Panels · Custom Decorative Metalwork · Bespoke Interior Architectural Features
+                    OUR INTERIOR SOLUTIONS:
+                    <br /><br />
+                    * Decorative Room Dividers and Screens
+                    <br />
+                    * Architectural Wall Art and Installations
+                    <br />
+                    * Decorative and Parametric Wall Panels
+                    <br />
+                    * Decorative Ceiling Panels and Features
+                    <br />
+                    * Architectural Lighting Fixtures
+                    <br />
+                    * Staircase Balustrades and Handrails 4
+                    <br />
+                    * Interior Wall Cladding and Fluted Panels
+                    <br />
+                    * Custom Decorative Metalwork
+                    <br />
+                    * Custom Interior Features
                 </p>
                 {/* </Reveal> */}
             </div>
