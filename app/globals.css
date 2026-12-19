@@ -18,7 +18,7 @@
   --color-primary-content: #ffffff;
   --color-secondary: #1dcd9f;
   --color-secondary-content: #ffffff;
-  --color-accent: #002887;
+  --color-accent: #A46E23;
   --color-accent-content: oklch(98% 0.01 160);
   --color-neutral: #fdfdfd;
   --color-neutral-content: #000000;
@@ -70,7 +70,6 @@
   --color-border: var(--border);
   --color-destructive: var(--destructive);
   --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
   --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
   --color-secondary-foreground: var(--secondary-foreground);

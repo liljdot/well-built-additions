@@ -1,0 +1,6 @@
+export const INSTAGRAM_LINK = ""
+export const TWITTER_LINK = ""
+export const FACEBOOK_LINK = ""
+export const LINKEDIN_LINK = ""
+export const YT_LINK = ""
+export const WHATSAPP_LINK = ""

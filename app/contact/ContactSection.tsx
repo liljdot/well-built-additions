@@ -4,12 +4,12 @@ import ContactForm from "./ContactForm"
 
 const ContactSection: React.FC = () => {
     return (
-        <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
+        <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen py-20 md:pt-40 overflow-y-scroll scrollbar-none">
             <Caption className="text-primary">
                 Visit or Reach Us
             </Caption>
 
-            <div className="w-full flex flex-col md:flex-row gap-9.5 md:p-6 text-white">
+            <div className="w-full flex flex-col md:flex-row gap-9.5 md:py-6 text-white">
                 <div className="w-full bg-primary flex flex-col gap-6 px-3.5 py-10 md:px-10">
                     <H3 className="text-lg lg:text-lg text-white">
                         Send An Enquiry
