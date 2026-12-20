@@ -19,8 +19,10 @@ const WhoSection: React.FC = () => {
 
                 <Reveal className="w-full" delay={0.6}>
                     <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
-                    WellBuilt Additions Ltd is a design, construction and architectural solutions company. We combine creative thinking, technical expertise and quality craftsmanship to create spaces that are functional, refined and built to last. From architectural facades to bespoke interior features and full construction projects, we bring the same precision to every detail.
-                </p>
+                        WellBuilt Additions Ltd is a design, construction and architectural solutions company. We bring together creative thinking, technical expertise and attention to detail to deliver spaces that are functional, refined and built to last.
+                        <br /><br />
+                        Our work spans building construction, architectural facades, interior and exterior elements, and custom architectural features. Every project is approached with a focus on thoughtful design, precision and quality execution.
+                    </p>
                 </Reveal>
             </div>
 
