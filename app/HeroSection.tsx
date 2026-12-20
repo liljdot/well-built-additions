@@ -4,13 +4,15 @@ import { H1 } from "@/components/ui/Typography";
 import Link from "next/link";
 
 const HeroSection: React.FC = () => {
+    const description = "We specialise in design, construction and finishing, alongside the design, fabrication and installation of custom laser-cut features and other architectural elements for interior and exterior spaces."
+    const servicesCaption = "DESIGN · CONSTRUCTION · ARCHITECTURAL SOLUTIONS & FINISHING"
     return (
         <Section className="flex flex-col gap-15 min-h-[70vh] md:h-screen pt-20 md:pt-40 overflow-y-scroll scrollbar-none">
             <div className="hidden md:flex flex-col gap-10">
                 <div className="flex flex-col text-primary">
                     <Reveal className="w-full">
                         <p className="text-base font-normal font-outfit">
-                            CONSTRUCTION · ARCHITECTURAL SOLUTIONS
+                            {servicesCaption}
                         </p>
                     </Reveal>
                     <div className="flex flex-row items-center">
@@ -24,7 +26,7 @@ const HeroSection: React.FC = () => {
 
                         <Reveal className="w-1/2" delay={1.2}>
                             <p className="text-base font-normal font-outfit px-6">
-                                We design, build and craft refined spaces, from complete structures to the architectural details that define them.
+                                {description}
                             </p>
                         </Reveal>
                     </div>
@@ -46,7 +48,7 @@ const HeroSection: React.FC = () => {
                     <div className="flex flex-col text-white md:text-primary text-center md:text-left">
                         <Reveal className="w-full">
                             <p className="text-xs/8 md:text-base text-center md:text-left font-normal font-outfit">
-                                CONSTRUCTION · ARCHITECTURAL SOLUTIONS
+                                {servicesCaption}
                             </p>
                         </Reveal>
                         <div className="flex flex-col gap-4 md:flex-row items-center">
@@ -60,7 +62,7 @@ const HeroSection: React.FC = () => {
 
                             <Reveal className="w-full md:w-1/2" delay={1.2}>
                                 <p className="text-base/6 font-normal font-outfit px-6">
-                                    We design, build and craft refined spaces, from complete structures to the architectural details that define them.
+                                    {description}
                                 </p>
                             </Reveal>
                         </div>
