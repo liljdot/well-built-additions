@@ -19,7 +19,7 @@ const HowSection: React.FC = () => {
 
                 <Reveal className="w-full" delay={0.6}>
                     <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
-                        From the first conversation to final delivery, every stage is planned, detailed and quality-checked.
+                        From the initial consultation to final delivery, we follow a structured process that ensures every project is properly assessed, planned and executed.
                     </p>
                 </Reveal>
 
