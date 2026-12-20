@@ -47,7 +47,7 @@ const HeroSection: React.FC = () => {
                 <div className="flex md:hidden flex-col gap-10 px-4 py-9 justify-center">
                     <div className="flex flex-col text-white md:text-primary text-center md:text-left">
                         <Reveal className="w-full">
-                            <p className="text-xs/8 md:text-base text-center md:text-left font-normal font-outfit">
+                            <p className="text-xs md:text-base text-center md:text-left font-normal font-outfit">
                                 {servicesCaption}
                             </p>
                         </Reveal>
