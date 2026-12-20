@@ -19,9 +19,35 @@ const ExteriorSection: React.FC = () => {
 
                 {/* <Reveal className="w-full" delay={0.6}> */}
                 <p className="text-sm/7 md:text-base/8 font-normal font-outfit">
-                    We design, fabricate and install exterior elements that improve how a property works and how it looks. That ranges from striking facades and screens to gates, canopies and outdoor structures, and it includes concealing the functional details that usually spoil a facade.
+                    We design, fabricate and install architectural elements for exterior spaces, including custom laser-cut features, facades, screens and outdoor structures. Our work enhances the appearance, functionality and character of buildings.
                     <br /><br />
-                    Architectural Facades and Cladding · Balcony Railings and Balustrades · Gates and Fencing Systems · Exterior Decorative Screens · AC Grilles and Equipment Enclosures · Duct Covers and Screening Systems · Carports and Canopies · Entrance Canopies · Pergolas and Outdoor Structures · Exterior Wall Features and Cladding · Architectural Planters and Decorative Elements · Outdoor Privacy Screens · Custom Outdoor Architectural Structures
+                    OUR EXTERIOR SOLUTIONS:
+                    <br /><br />
+                    * Architectural Facades and Cladding
+                    <br />
+                    * Balcony Railings and Balustrades
+                    <br />
+                    * Gates and Fencing Systems
+                    <br />
+                    * Exterior Decorative Screens
+                    <br />
+                    * AC Grilles and Equipment Enclosures
+                    <br />
+                    * Duct Covers and Screening Systems
+                    <br />
+                    * Carports and Canopies
+                    <br />
+                    * Entrance Canopies
+                    <br />
+                    * Pergolas and Outdoor Structures
+                    <br />
+                    * Exterior Wall Features and Cladding
+                    <br />
+                    * Architectural Planters and Decorative Elements
+                    <br />
+                    * Outdoor Privacy Screens
+                    <br />
+                    * Custom Outdoor Architectural Structure
                 </p>
                 {/* </Reveal> */}
             </div>
