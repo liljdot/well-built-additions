@@ -32,10 +32,11 @@ const HowSection: React.FC = () => {
 const ProcessList: FC<{ delay: number }> = ({ delay }) => {
     const steps: string[] = [
         "CONSULT",
+        "INSPECT",
         "DESIGN",
-        "SPECIFY",
-        "FABRICATE",
-        "BUILD",
+        "SPECIFY & APPROVE",
+        "PROCURE & PREPARE",
+        "FABRICATE & BUILD",
         "INSTALL & FINISH",
         "DELIVER"
     ]
