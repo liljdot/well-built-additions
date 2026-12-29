@@ -8,6 +8,8 @@ import { Dispatch, FC, SetStateAction, useEffect, useState, useSyncExternalStore
 import { ProjectsAlbum } from "./GallerySection"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenuRadioItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { ChevronDown } from "lucide-react"
+import Link from "next/link"
+import { WHATSAPP_LINK } from "../data"
 
 const subscribeToHash = (callback: () => void) => {
     window.addEventListener("hashchange", callback)
@@ -59,25 +61,35 @@ const ProjectGallery: FC<Props> = ({ album }) => {
                 </TabsList>
                 <TabsContent value="interior">
                     <div className="flex flex-col gap-6">
-                        <CategoryDropdown
-                            categories={interiorCategories}
-                            selectedCatgory={selectedInteriorCategory}
-                            setSelectedCategory={setSelectedInteriorCategory}
-                        />
+                        <div className="flex items-start justify-between">
+                            <CategoryDropdown
+                                categories={interiorCategories}
+                                selectedCatgory={selectedInteriorCategory}
+                                setSelectedCategory={setSelectedInteriorCategory}
+                            />
+                            <Link href={WHATSAPP_LINK} className="btn btn-primary text-white font-outfit font-normal border border-primary rounded-none" >
+                                Make An Inquiry →
+                            </Link>
+                        </div>
                         <Gallery images={album.interior[selectedInteriorCategory]} />
                     </div>
                 </TabsContent>
                 <TabsContent value="exterior">
                     <div className="flex flex-col gap-6">
-                        <CategoryDropdown
-                            categories={exteriorCategories}
-                            selectedCatgory={selectedExteriorCategory}
-                            setSelectedCategory={setSelectedExteriorCategory}
-                        />
+                        <div className="flex items-start justify-between">
+                            <CategoryDropdown
+                                categories={exteriorCategories}
+                                selectedCatgory={selectedExteriorCategory}
+                                setSelectedCategory={setSelectedExteriorCategory}
+                            />
+                            <Link href={WHATSAPP_LINK} className="btn btn-primary text-white font-outfit font-normal border border-primary rounded-none" >
+                                Make An Inquiry →
+                            </Link>
+                        </div>
                         <Gallery images={album.exterior[selectedExteriorCategory]} />
                     </div>
                 </TabsContent>
-            </Tabs>
+            </Tabs >
 
             <div className="flex flex-col md:hidden gap-25">
                 <div id="construction" className="flex flex-col gap-5">
@@ -93,6 +105,9 @@ const ProjectGallery: FC<Props> = ({ album }) => {
                             setSelectedCategory={setSelectedInteriorCategory}
                         />
                         <Gallery images={album.interior[selectedInteriorCategory]} />
+                        <Link href={WHATSAPP_LINK} className="md:hidden w-fit self-center btn btn-primary text-white font-outfit font-normal border border-primary rounded-none" >
+                            Make An Inquiry →
+                        </Link>
                     </div>
                 </div>
 
@@ -109,6 +124,9 @@ const ProjectGallery: FC<Props> = ({ album }) => {
                             setSelectedCategory={setSelectedExteriorCategory}
                         />
                         <Gallery images={album.exterior[selectedExteriorCategory]} />
+                        <Link href={WHATSAPP_LINK} className="md:hidden w-fit self-center btn btn-primary text-white font-outfit font-normal border border-primary rounded-none" >
+                            Make An Inquiry →
+                        </Link>
                     </div>
                 </div>
             </div>
