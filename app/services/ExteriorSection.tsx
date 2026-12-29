@@ -52,7 +52,7 @@ const ExteriorSection: React.FC = () => {
                 {/* </Reveal> */}
             </div>
 
-            <Link href={"/projects#additions"} className="flex md:self-end justify-self-end">
+            <Link href={"/projects#exterior"} className="flex md:self-end justify-self-end">
                 See Exterior Projects →
             </Link>
         </Section>

@@ -26,7 +26,7 @@ const ConstructionSection: React.FC = () => {
                 {/* </Reveal> */}
             </div>
 
-            <Link href={"/projects#construction"} className="flex md:self-end justify-self-end">
+            <Link href={"/projects#exterior"} className="flex md:self-end justify-self-end">
                 See Construction Projects →
             </Link>
         </Section>

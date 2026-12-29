@@ -44,7 +44,7 @@ const InteriorSection: React.FC = () => {
                 {/* </Reveal> */}
             </div>
 
-            <Link href={"/projects#additions"} className="flex md:self-end justify-self-end">
+            <Link href={"/projects#interior"} className="flex md:self-end justify-self-end">
                 See Interior Projects →
             </Link>
         </Section>

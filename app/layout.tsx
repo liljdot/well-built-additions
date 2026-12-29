@@ -3,6 +3,8 @@ import { Outfit, Iosevka_Charon } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { QueryClient } from "@tanstack/react-query";
+import QueryClientProviderWrapper from "@/components/providers/QueryClientProviderWrapper";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -23,15 +25,18 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+
   return (
     <html
       lang="en"
       className={`${outfit.variable} ${iosevka_charon.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-neutral">
-        <Header />
-        {children}
-        <Footer />
+        <QueryClientProviderWrapper>
+          <Header />
+          {children}
+          <Footer />
+        </QueryClientProviderWrapper>
       </body>
     </html>
   );

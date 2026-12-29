@@ -2,6 +2,7 @@ import Section from "@/components/layout/Section"
 // import Reveal from "@/components/ui/Reveal"
 import { Caption, H2 } from "@/components/ui/Typography"
 import Link from "next/link"
+import { WHATSAPP_LINK } from "../data"
 
 const ProfessionalsSection: React.FC = () => {
     return (
@@ -24,7 +25,7 @@ const ProfessionalsSection: React.FC = () => {
                 {/* </Reveal> */}
             </div>
 
-            <Link href={"/projects"} className="flex md:self-end justify-self-end">
+            <Link href={WHATSAPP_LINK} className="flex md:self-end justify-self-end">
                 Discuss a Collaboration →
             </Link>
         </Section>

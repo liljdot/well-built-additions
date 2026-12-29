@@ -1,16 +1,18 @@
-import { NextResponse } from 'next/server';
-// import { EmailTemplate } from '../../../components/email-template';
+import { email } from '@/app/data';
+import Inquiry from '@/app/emails/inquiry';
+import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-export async function POST() {
+export async function POST(req: NextRequest) {
+    const { phone, message, name } = await req.json()
 
     const { data, error } = await resend.emails.send({
         from: 'hello@wellbuiltadditions.com',
-        to: "jehuoki@gmail.com",
-        subject: 'Hello world',
-        react: (() => (<p>hello</p>))(),
+        to: email,
+        subject: `Message from ${name}`,
+        react: Inquiry({ phone, message, name }),
     });
 
     if (error) {

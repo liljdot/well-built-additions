@@ -38,7 +38,7 @@ const FooterStart: FC = () => {
                     </H1>
 
                     <div className="flex">
-                        <Link href={""} className="btn btn-ghost text-white font-outfit font-normal border border-white rounded-none">
+                        <Link href={WHATSAPP_LINK} className="btn btn-ghost text-white font-outfit font-normal border border-white rounded-none">
                             START A PROJECT →
                         </Link>
                     </div>

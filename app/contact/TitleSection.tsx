@@ -1,5 +1,7 @@
 import Section from "@/components/layout/Section";
 import { H1 } from "@/components/ui/Typography";
+import Link from "next/link";
+import { WHATSAPP_LINK } from "../data";
 
 const TitleSection: React.FC = () => {
     return (
@@ -30,9 +32,9 @@ const TitleSection: React.FC = () => {
                 </div>
 
                 <div className="flex justify-center pb-9">
-                    <button className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                    <Link href={WHATSAPP_LINK} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
                         Start a Project →
-                    </button>
+                    </Link>
                 </div>
             </div>
         </Section>

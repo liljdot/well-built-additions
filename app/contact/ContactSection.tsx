@@ -1,6 +1,7 @@
 import Section from "@/components/layout/Section"
 import { Caption, H3 } from "@/components/ui/Typography"
 import ContactForm from "./ContactForm"
+import { email, phone } from "../data"
 
 const ContactSection: React.FC = () => {
     return (
@@ -32,8 +33,8 @@ const ContactSection: React.FC = () => {
                     </div>
 
                     <div className="flex flex-col gap-4">
-                        <p className="font-open-sans text-lg">WhatsApp: {"whatsappContact"}</p>
-                        <p className="font-open-sans text-lg">Email: {"emailContact"}</p>
+                        <p className="font-open-sans text-lg">WhatsApp: {phone}</p>
+                        <p className="font-open-sans text-lg">Email: {email}</p>
                         {/* <p className="font-open-sans text-lg">Hours: Mon–Sat, 9am–6pm</p> */}
                     </div>
                 </div>

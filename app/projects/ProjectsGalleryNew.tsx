@@ -75,7 +75,7 @@ const ProjectGallery: FC<Props> = ({ album }) => {
             <div className="flex flex-col md:hidden gap-25">
                 <div id="construction" className="flex flex-col gap-5">
                     <Caption>
-                        Construction & Finishing
+                        Interior Additions
                     </Caption>
 
                     {/* <Gallery images={constructionImages} /> */}

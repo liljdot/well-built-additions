@@ -1,6 +1,8 @@
 import Section from "@/components/layout/Section"
 // import Reveal from "@/components/ui/Reveal"
 import { H2 } from "@/components/ui/Typography"
+import Link from "next/link"
+import { WHATSAPP_LINK } from "../data"
 
 
 const SpaceSection: React.FC = async () => {
@@ -22,9 +24,9 @@ const SpaceSection: React.FC = async () => {
                 {/* </Reveal> */}
 
                 <div className="flex flex-row gap-6 justify-start">
-                    <button className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                    <Link href={WHATSAPP_LINK} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
                         Start a Project →
-                    </button>
+                    </Link>
 
                 </div>
             </div>

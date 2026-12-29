@@ -1,8 +1,8 @@
 "use client"
 
-// import { useMutation } from "@tanstack/react-query"
+import { useMutation } from "@tanstack/react-query"
 import { useState } from "react"
-// import toast, { Toaster } from "react-hot-toast"
+import toast, { Toaster } from "react-hot-toast"
 
 interface FormData {
     name: string
@@ -17,12 +17,12 @@ const ContactForm: React.FC = () => {
         message: ""
     })
 
-    // const { mutateAsync, isPending } = useMutation({
-    //     mutationFn: () => fetch("/api/send", {
-    //         method: "POST",
-    //         body: JSON.stringify(formData)
-    //     })
-    // })
+    const { mutateAsync, isPending } = useMutation({
+        mutationFn: () => fetch("/api/emails", {
+            method: "POST",
+            body: JSON.stringify(formData)
+        })
+    })
 
     const updateFormData = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         setFormData({
@@ -32,20 +32,20 @@ const ContactForm: React.FC = () => {
     }
 
     const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    //     e.preventDefault()
+        e.preventDefault()
 
-    //     mutateAsync()
-    //         .then(() => {
-    //             toast.success("Message has been sent.")
-    //             setFormData({ message: "", name: "", phone: "" })
-    //         }
-    //         )
-    //         .catch(err => toast.error(`Error sending message: ${err.message}`))
+        mutateAsync()
+            .then(() => {
+                toast.success("Message has been sent.")
+                setFormData({ message: "", name: "", phone: "" })
+            }
+            )
+            .catch(err => toast.error(`Error sending message: ${err.message}`))
     }
 
     return (
         <form onSubmit={handleSubmit} className="flex flex-col gap-5 font-open-sans">
-            {/* <Toaster /> */}
+            <Toaster />
             <label className="input w-full bg-transparent border border-white rounded-none">
                 <input name="name" type="name" className="grow" placeholder="Name" value={formData.name} onChange={updateFormData} />
             </label>
@@ -55,7 +55,7 @@ const ContactForm: React.FC = () => {
             <textarea name="message" className="textarea w-full bg-transparent border border-white h-36 rounded-none" placeholder="Your Enquiry" value={formData.message} onChange={updateFormData}></textarea>
             <button disabled={false} type="submit" className="btn w-full bg-white text-primary border-accent border rounded-none">
                 {
-                    false ? <span className="loading loading-spinner loading-xl" />
+                    isPending ? <span className="loading loading-dots loading-xl" />
                         : "Submit"
                 }
             </button>

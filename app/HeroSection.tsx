@@ -2,6 +2,7 @@ import Section from "@/components/layout/Section";
 import Reveal from "@/components/ui/Reveal";
 import { H1 } from "@/components/ui/Typography";
 import Link from "next/link";
+import { WHATSAPP_LINK } from "./data";
 
 const HeroSection: React.FC = () => {
     const description = "We specialise in design, construction and finishing, alongside the design, fabrication and installation of custom laser-cut features and other architectural elements for interior and exterior spaces."
@@ -37,7 +38,7 @@ const HeroSection: React.FC = () => {
                         View Our Projects
                     </Link>
 
-                    <Link href={""} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
+                    <Link href={WHATSAPP_LINK} className="btn btn-ghost text-primary font-outfit font-normal border border-primary rounded-none">
                         Start a Project →
                     </Link>
                 </div>
