@@ -24,7 +24,13 @@ const GallerySection: React.FC = async () => {
             ["Decorative and Parametric Wall Panels"]: await getImages("/assets/images/projects/interior/parametric-wall-panels"),
             ["Bespoke Interior and Architectural Features"]: await getImages("/assets/images/projects/interior/architectural-features")
         },
-        exterior: {}
+        exterior: {
+            ["AC Grilles and Equipment Enclosures"]: await getImages("/assets/images/projects/exterior/ac-grilles"),
+            ["Architectural Facade and Cladding"]: await getImages("/assets/images/projects/exterior/architectural-facade"),
+            ["Carports and Canopies"]: await getImages("/assets/images/projects/exterior/carports"),
+            ["Gates and Fencing systems"]: await getImages("/assets/images/projects/exterior/fencing-systems"),
+            ["Pergolas and Outdoor Structures"]: await getImages("/assets/images/projects/exterior/outdoor-structures")
+        }
     }
 
     return (

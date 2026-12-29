@@ -68,7 +68,14 @@ const ProjectGallery: FC<Props> = ({ album }) => {
                     </div>
                 </TabsContent>
                 <TabsContent value="exterior">
-                    {/* <Gallery images={additiionImage} /> */}
+                    <div className="flex flex-col gap-6">
+                        <CategoryDropdown
+                            categories={exteriorCategories}
+                            selectedCatgory={selectedExteriorCategory}
+                            setSelectedCategory={setSelectedExteriorCategory}
+                        />
+                        <Gallery images={album.exterior[selectedExteriorCategory]} />
+                    </div>
                 </TabsContent>
             </Tabs>
 
@@ -95,6 +102,14 @@ const ProjectGallery: FC<Props> = ({ album }) => {
                     </Caption>
 
                     {/* <Gallery images={additiionImage} /> */}
+                    <div className="flex flex-col gap-6">
+                        <CategoryDropdown
+                            categories={exteriorCategories}
+                            selectedCatgory={selectedExteriorCategory}
+                            setSelectedCategory={setSelectedExteriorCategory}
+                        />
+                        <Gallery images={album.exterior[selectedExteriorCategory]} />
+                    </div>
                 </div>
             </div>
         </>
