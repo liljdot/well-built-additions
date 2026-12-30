@@ -36,6 +36,7 @@ const GallerySection: React.FC = async () => {
     return (
         <Section className="flex flex-col gap-8.5  md:gap-15 min-h-[70vh] md:h-screen py-20 md:py-40 overflow-y-scroll scrollbar-none">
             <ProjectGallery album={album} />
+
         </Section>
     )
 }

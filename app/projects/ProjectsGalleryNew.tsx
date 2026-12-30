@@ -10,6 +10,8 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenu
 import { ChevronDown } from "lucide-react"
 import Link from "next/link"
 import { WHATSAPP_LINK } from "../data"
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog"
+import { ImageCarousel } from "./ImageCarousel"
 
 const subscribeToHash = (callback: () => void) => {
     window.addEventListener("hashchange", callback)
@@ -152,7 +154,7 @@ const CategoryDropdown: FC<CategoryDropdownProps> = ({ categories, selectedCatgo
             <DropdownMenuContent className={"rounded-none border border-primary w-fit"}>
                 <DropdownMenuRadioGroup value={selectedCatgory} onValueChange={setSelectedCategory}>
                     {
-                        categories.map(c => (<DropdownMenuRadioItem className={"btn btn-ghost w-full h-fit text-primary font-outfit font-normal rounded-none"} key={c} value={c}>
+                        categories.map(c => (<DropdownMenuRadioItem className={"justify-between btn btn-ghost w-full h-fit text-primary font-outfit font-normal rounded-none"} key={c} value={c}>
                             {c}
                         </DropdownMenuRadioItem>
                         ))
@@ -168,15 +170,21 @@ interface GalleryProps {
 }
 
 const Gallery: FC<GalleryProps> = ({ images }) => {
+    const [carouselIndex, setCarouselIndex] = useState<number | null>(null)
 
     return (
-        <>
+        <Dialog
+            open={carouselIndex !== null}
+            onOpenChange={(open) => {
+                if (!open) setCarouselIndex(null)
+            }}
+        >
 
             <div
                 className="flex w-full flex-row flex-wrap content-start items-start gap-1 lg:gap-2"
             >
                 {images.map((src, i) => (
-                    <GalleryImage key={src} src={src} i={i} />
+                    <GalleryImage key={src} src={src} onSelect={() => setCarouselIndex(i)} />
                 ))}
             </div>
 
@@ -187,16 +195,19 @@ const Gallery: FC<GalleryProps> = ({ images }) => {
                     <GalleryImage key={src} src={src} i={i} />
                 ))}
             </div> */}
-        </>
+            <DialogContent className={"w-fit"}>
+                <ImageCarousel index={carouselIndex} images={images} />
+            </DialogContent>
+        </Dialog>
     )
 }
 
 interface GalleryImageProps {
     src: string
-    i: number
+    onSelect: () => void
 }
 
-const GalleryImage: FC<GalleryImageProps> = ({ src }) => {
+const GalleryImage: FC<GalleryImageProps> = ({ src, onSelect }) => {
 
     return (
         <div
@@ -205,7 +216,13 @@ const GalleryImage: FC<GalleryImageProps> = ({ src }) => {
             )}
         >
             {/* <RevealImage> */}
-            <Image src={src} alt="" fill sizes="288px" className="object-cover" />
+            <DialogTrigger
+                type="button"
+                onClick={onSelect}
+                className="relative block size-full cursor-pointer"
+            >
+                <Image src={src} alt="" fill sizes="288px" className="object-cover" />
+            </DialogTrigger>
             {/* </RevealImage> */}
         </div>
     )
