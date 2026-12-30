@@ -74,7 +74,7 @@ const HeroSection: React.FC = () => {
                             View Our Projects
                         </Link>
 
-                        <Link href={""} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
+                        <Link href={WHATSAPP_LINK} className="btn btn-neutral text-primary font-outfit font-normal border border-primary rounded-none">
                             Start a Project →
                         </Link>
                     </div>

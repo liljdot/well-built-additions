@@ -47,12 +47,12 @@ const ContactForm: React.FC = () => {
         <form onSubmit={handleSubmit} className="flex flex-col gap-5 font-open-sans">
             <Toaster />
             <label className="input w-full bg-transparent border border-white rounded-none">
-                <input name="name" type="name" className="grow" placeholder="Name" value={formData.name} onChange={updateFormData} />
+                <input required name="name" type="name" className="grow" placeholder="Name" value={formData.name} onChange={updateFormData} />
             </label>
             <label className="input w-full bg-transparent border border-white rounded-none">
-                <input name="phone" type="number" className="grow" placeholder="Phone Number" value={formData.phone} onChange={updateFormData} />
+                <input required name="phone" type="number" className="grow" placeholder="Phone Number" value={formData.phone} onChange={updateFormData} />
             </label>
-            <textarea name="message" className="textarea w-full bg-transparent border border-white h-36 rounded-none" placeholder="Your Enquiry" value={formData.message} onChange={updateFormData}></textarea>
+            <textarea required name="message" className="textarea w-full bg-transparent border border-white h-36 rounded-none" placeholder="Your Enquiry" value={formData.message} onChange={updateFormData}></textarea>
             <button disabled={false} type="submit" className="btn w-full bg-white text-primary border-accent border rounded-none">
                 {
                     isPending ? <span className="loading loading-dots loading-xl" />
